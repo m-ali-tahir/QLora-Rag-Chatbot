@@ -1,0 +1,20 @@
+{
+  "comparison": {
+    "base": {
+      "rouge_l": 0.1351,
+      "bert_f1": 0.8346,
+      "avg_latency_s": 16.3
+    },
+    "finetuned": {
+      "rouge_l": 0.1876,
+      "bert_f1": 0.8517,
+      "avg_latency_s": 11.1
+    },
+    "rag": {
+      "rouge_l": 0.1406,
+      "bert_f1": 0.8358,
+      "avg_latency_s": 12.1
+    }
+  },
+  "ragas": {}
+}

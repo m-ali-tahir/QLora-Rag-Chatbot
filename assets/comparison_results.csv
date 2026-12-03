@@ -1,0 +1,4 @@
+approach,rouge_l,bert_f1,avg_latency_s
+base,0.1351,0.8346,16.3
+finetuned,0.1876,0.8517,11.1
+rag,0.1406,0.8358,12.1

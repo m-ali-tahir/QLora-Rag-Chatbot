@@ -1,0 +1,8 @@
+torch
+transformers>=4.40.0
+peft>=0.10.0
+accelerate>=0.29.0
+bitsandbytes>=0.43.0      # only used on a regular GPU (4-bit); ZeroGPU loads bf16
+datasets>=2.18.0
+sentence-transformers>=2.7.0
+rank-bm25>=0.2.2
